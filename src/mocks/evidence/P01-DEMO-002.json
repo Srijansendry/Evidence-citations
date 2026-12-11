@@ -1,0 +1,222 @@
+{
+  "case_number": "P01-DEMO-002",
+  "hospital": "Metro Heart Institute",
+  "clinical_facts": [
+    {
+      "fact_id": "F-201",
+      "category": "DIAGNOSIS",
+      "name": "Triple vessel coronary artery disease",
+      "event_date": "2026-12-04",
+      "source_text": "Coronary angiography demonstrates severe triple vessel disease involving LAD, LCx, and RCA.",
+      "citations": [
+        {
+          "citation_id": "C-201",
+          "document_id": "DOC-201",
+          "file_name": "Coronary_Angiography.pdf",
+          "page_number": 2,
+          "page_url": "/api/documents/DOC-201/pages/2/",
+          "quote": "Severe triple vessel disease involving proximal LAD (85% stenosis) and LCx/RCA segments.",
+          "regions": [
+            {
+              "x": 0.12,
+              "y": 0.31,
+              "width": 0.74,
+              "height": 0.035
+            },
+            {
+              "x": 0.12,
+              "y": 0.355,
+              "width": 0.48,
+              "height": 0.035
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F-202",
+      "category": "CLINICAL_FINDING",
+      "name": "Left ventricular ejection fraction 38%",
+      "event_date": "2026-12-05",
+      "source_text": "Transthoracic echocardiogram shows reduced LVEF of 38% with anterior wall hypokinesia.",
+      "citations": [
+        {
+          "citation_id": "C-202",
+          "document_id": "DOC-202",
+          "file_name": "Echocardiogram_Report.png",
+          "page_number": 1,
+          "page_url": "/api/documents/DOC-202/pages/1/",
+          "quote": "LVEF measured at 38% with mild-to-moderate anterior wall hypokinesia.",
+          "regions": [
+            {
+              "x": 0.14,
+              "y": 0.41,
+              "width": 0.68,
+              "height": 0.038
+            }
+          ]
+        },
+        {
+          "citation_id": "C-203",
+          "document_id": "DOC-201",
+          "file_name": "Coronary_Angiography.pdf",
+          "page_number": 3,
+          "page_url": "/api/documents/DOC-201/pages/3/",
+          "quote": "LV function moderately impaired (EF 38%); surgical revascularization advised.",
+          "regions": [
+            {
+              "x": 0.13,
+              "y": 0.46,
+              "width": 0.71,
+              "height": 0.035
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F-203",
+      "category": "LAB_RESULT",
+      "name": "Elevated Troponin-I level",
+      "event_date": "2026-12-03",
+      "source_text": "High-sensitivity Troponin-I measured at 0.84 ng/mL.",
+      "citations": [
+        {
+          "citation_id": "C-204",
+          "document_id": "DOC-203",
+          "file_name": "Cardiac_Lab_Panel.png",
+          "page_number": 1,
+          "page_url": "/api/documents/DOC-203/pages/1/",
+          "quote": "Troponin-I (hs): 0.84 ng/mL (Elevated above reference limit).",
+          "regions": [
+            {
+              "x": 0.15,
+              "y": 0.38,
+              "width": 0.64,
+              "height": 0.038
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fact_id": "F-204",
+      "category": "PROCEDURE",
+      "name": "Pre-operative anesthesia clearance pending",
+      "event_date": null,
+      "source_text": "Anesthesia clearance note not yet linked to a masked document.",
+      "citations": []
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-201",
+      "file_name": "Coronary_Angiography.pdf",
+      "file_type": "application/pdf",
+      "document_type": "PDF",
+      "page_count": 3,
+      "masked_available": true,
+      "viewer": {
+        "viewer_type": "paginated",
+        "open_url": "/masked-documents/DOC-201"
+      },
+      "download": {
+        "format": "application/pdf",
+        "file_name": "Coronary_Angiography_masked.pdf",
+        "download_url": "/api/documents/DOC-201/masked-download/",
+        "status": "available"
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image_url": "/api/documents/DOC-201/pages/1/",
+          "width": 1241,
+          "height": 1754
+        },
+        {
+          "page_number": 2,
+          "image_url": "/api/documents/DOC-201/pages/2/",
+          "width": 1241,
+          "height": 1754
+        },
+        {
+          "page_number": 3,
+          "image_url": "/api/documents/DOC-201/pages/3/",
+          "width": 1241,
+          "height": 1754
+        }
+      ]
+    },
+    {
+      "document_id": "DOC-202",
+      "file_name": "Echocardiogram_Report.png",
+      "file_type": "image/png",
+      "document_type": "IMAGE",
+      "page_count": 1,
+      "masked_available": true,
+      "viewer": {
+        "viewer_type": "paginated",
+        "open_url": "/masked-documents/DOC-202"
+      },
+      "download": {
+        "format": "image/png",
+        "file_name": "Echocardiogram_Report_masked.png",
+        "download_url": "/api/documents/DOC-202/masked-download/",
+        "status": "available"
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image_url": "/api/documents/DOC-202/pages/1/",
+          "width": 1241,
+          "height": 1754
+        }
+      ]
+    },
+    {
+      "document_id": "DOC-203",
+      "file_name": "Cardiac_Lab_Panel.png",
+      "file_type": "image/png",
+      "document_type": "IMAGE",
+      "page_count": 1,
+      "masked_available": true,
+      "viewer": {
+        "viewer_type": "paginated",
+        "open_url": "/masked-documents/DOC-203"
+      },
+      "download": {
+        "format": "image/png",
+        "file_name": "Cardiac_Lab_Panel_masked.png",
+        "download_url": "/api/documents/DOC-203/masked-download/",
+        "status": "unavailable"
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image_url": "/api/documents/DOC-203/pages/1/",
+          "width": 1241,
+          "height": 1754
+        }
+      ]
+    },
+    {
+      "document_id": "DOC-204",
+      "file_name": "Cardiology_Consult_Note.pdf",
+      "file_type": "application/pdf",
+      "document_type": "PDF",
+      "page_count": 2,
+      "masked_available": false,
+      "viewer": {
+        "viewer_type": "paginated",
+        "open_url": "/masked-documents/DOC-204"
+      },
+      "download": {
+        "format": "application/pdf",
+        "file_name": "Cardiology_Consult_Note_masked.pdf",
+        "download_url": "/api/documents/DOC-204/masked-download/",
+        "status": "unavailable"
+      },
+      "pages": []
+    }
+  ]
+}
